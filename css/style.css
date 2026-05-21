@@ -1,0 +1,50 @@
+ body { 
+    background-color: #e4e3e3;
+    font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; 
+}
+
+        header, footer 
+        { 
+            background: #565555; color: rgb(190, 188, 188); padding: 1rem; text-align: center;
+         }
+        nav a {
+            
+            color: rgb(255, 255, 255); margin: 0 10px; text-decoration: none; 
+        }
+        
+        main 
+        { 
+            max-width: 800px; margin: 20px auto; padding: 0 20px;
+         }
+       
+         article 
+        { 
+            margin-bottom: 40px; 
+        }
+        aside
+         { 
+            background: #ffffff; padding: 15px; margin-top: 20px; border-left: 4px solid #333; 
+        }
+        
+        figure 
+
+        { 
+            text-align: center; background: #eee; padding: 10px; margin: 20px 0; 
+        }
+        figcaption {
+
+             font-size: 0.9rem; color: #555;
+            
+            }
+
+          #titulo{
+
+            font-size: 36px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            
+          } 
+
+       header {
+
+       border-radius: 10px;
+       }

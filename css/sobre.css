@@ -1,0 +1,65 @@
+body {
+    background-color: #e4e3e3;
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #565555;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+#titulo {
+    font-size: 36px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', Arial, sans-serif;
+}
+
+
+nav a {
+    
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover 
+{
+    text-decoration: underline;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Artigos */
+article {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+/* Caixa lateral */
+aside {
+    background: #ffffff;
+    padding: 15px;
+    margin-top: 20px;
+    border-left: 4px solid #333;
+    border-radius: 4px;
+}
+
+/* Rodapé */
+footer {
+    background: #565555;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 20px;
+}
